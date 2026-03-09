@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infant Cry Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+
+</head>
+<body>
+    <!-- <img src="{{ url_for('static', filename='baby.jpeg') }}" alt="Baby Image"> -->
+
+
+
+
+
+    <div class="container">
+        <div class="overlay"></div>
+        <div class="card">
+            <div class="card-header">
+                <h1 class="card-title">Baby Cry Analyzer</h1>
+                <p class="card-description">Upload an audio file of a baby crying for analysis</p>
+            </div>
+            <div class="card-content">
+                <div class="input-group">
+                    <label for="audio-file">Upload Audio File</label>
+                    <input type="file" id="audio-file" accept="audio/*">
+                </div>
+                <div id="file-name" class="file-name"></div>
+                <button id="analyze-btn" class="analyze-btn" disabled>Analyze Cry</button>
+            </div>
+            <div class="card-footer">
+                <div id="analysis-result" class="analysis-result"></div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
